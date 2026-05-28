@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Language Translator</h1>
+
+    <textarea id="inputText" placeholder="Enter text"></textarea>
+
+    <div class="dropdowns">
+      <button onclick="swapLanguages()">Swap Languages</button>
+        <select id="sourceLang">
+            
+        </select>
+
+        <select id="targetLang">
+            
+        </select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <h3>Translated Text:</h3>
+    <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
