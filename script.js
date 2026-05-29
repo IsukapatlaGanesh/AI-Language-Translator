@@ -73,7 +73,9 @@ async function translateText() {
         const url =
         `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${source}&tl=${target}&dt=t&q=${encodeURIComponent(text)}`;
 
-        const response = await fetch(url);
+        const response = await fetch(
+    "https://corsproxy.io/?" + encodeURIComponent(url)
+);
 
         const data = await response.json();
 
